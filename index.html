@@ -3,18 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Credit Card Logo</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My First HTML Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #0077cc;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
 
-<div class="card">
-    <div class="chip"></div>
-    <h2>CREDIT CARD</h2>
-    <p id="number">**** **** **** 1234</p>
-    <button onclick="changeNumber()">Change Number</button>
-</div>
+    <h1>Welcome to HTML!</h1>
+    <p>This is a simple HTML page with a button.</p>
 
-<script src="script.js"></script>
+    <button onclick="showMessage()">Click Me</button>
+
+    <script>
+        function showMessage() {
+            alert("Hello! You clicked the button.");
+        }
+    </script>
+
 </body>
 </html>
